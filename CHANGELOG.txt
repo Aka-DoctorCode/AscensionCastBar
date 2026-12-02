@@ -1,3 +1,8 @@
+<h1>@project-version@</h1>
+<ul>
+    <li>.toc update for version 12.1.7</li>
+</ul>
+<br>
 <h1>V67</h1>
 <ul>
     <li>Fixed a Lua error (attempt to call a nil value) when selecting a statusbar texture in the configuration options.</li>

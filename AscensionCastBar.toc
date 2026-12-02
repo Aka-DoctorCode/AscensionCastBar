@@ -1,12 +1,12 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Ascension Cast Bar
 ## Notes: Enhanced and customizable cast bar that integrates with cooldown manager integration for retail wow
 ## Author: Aka-DoctorCode
 ## Category: Combat
-## Version: V67
+## Version: @project-version@
 ## SavedVariables: AscensionCastBarDB
-## RequiredDeps: AscensionSuit
-## IconTexture: Interface\AddOns\AscensionCastBar\Media\AkaDoctorCode.png
+## RequiredDeps: AscensionFactory
+## IconTexture: Interface\AddOns\AscensionCastBar\Media\AkaDoctorCode.jpeg
 ## X-Curse-Project-ID: 1405023
 ## X-Wago-ID: ZKxZBvNk
 
